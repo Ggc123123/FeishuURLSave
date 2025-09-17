@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>收藏到飞书</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>收藏到飞书</h1>
+        </div>
+        
+        <div class="main-content" id="mainContent">
+            <div class="form-group">
+                <label for="url">网站地址</label>
+                <input type="url" id="url" readonly>
+            </div>
+            
+            <div class="form-group">
+                <label for="description">网站说明</label>
+                <input type="text" id="description" placeholder="请输入网站说明">
+            </div>
+            
+            <div class="form-group">
+                <label for="remarks">备注</label>
+                <textarea id="remarks" placeholder="可选备注信息"></textarea>
+            </div>
+            
+            <div class="button-group">
+                <button id="saveBtn" class="primary-btn">收藏</button>
+                <button id="configBtn" class="secondary-btn">配置</button>
+            </div>
+            
+            <div id="message" class="message"></div>
+        </div>
+        
+        <div class="config-content" id="configContent" style="display: none;">
+            <div class="config-header">
+                <button id="backBtn" class="back-btn">← 返回</button>
+                <h2>飞书配置</h2>
+            </div>
+            
+            <div class="form-group">
+                <label for="appId">App ID</label>
+                <input type="text" id="appId" placeholder="请输入飞书App ID">
+            </div>
+            
+            <div class="form-group">
+                <label for="appSecret">App Secret</label>
+                <input type="password" id="appSecret" placeholder="请输入飞书App Secret">
+            </div>
+            
+            <div class="form-group">
+                <label for="bitableUrl">多维表格地址</label>
+                <input type="url" id="bitableUrl" placeholder="请输入飞书多维表格地址">
+            </div>
+            
+            <div class="button-group">
+                <button id="testBtn" class="secondary-btn">测试连接</button>
+                <button id="diagnoseBtn" class="secondary-btn">诊断字段</button>
+                <button id="debugApiBtn" class="secondary-btn">API调试</button>
+                <button id="clearCacheBtn" class="secondary-btn">完全重置</button>
+                <button id="saveConfigBtn" class="primary-btn">保存配置</button>
+            </div>
+            
+            <div id="fieldInfo" class="field-info" style="display: none;">
+                <h4>检测到的字段：</h4>
+                <div id="fieldList"></div>
+            </div>
+            
+            <div id="configMessage" class="message"></div>
+        </div>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>
